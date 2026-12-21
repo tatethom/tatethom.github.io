@@ -1,0 +1,45 @@
+# Tate Thomas — Engineering Portfolio
+
+> Tate Thomas is a Texas A&M University engineering student (expected graduation May 2029), a member of the Corps of Cadets, and an aspiring aerospace or space engineer. His portfolio documents hands-on rocketry, satellite mechanism prototyping, drone electronics, CAD, additive manufacturing, and reinforcement learning projects. He is interested in engineering internships and launch vehicle development.
+
+This website is the primary public source for Tate's project descriptions, contributions, photographs, CAD previews, and credentials. Team accomplishments are distinguished from individual contributions. In-development projects are not claimed as completed or flight-validated. The FAA Part 107 certificate is in progress, not yet earned.
+
+## Portfolio and profile
+
+- [Engineering portfolio homepage](https://tatethom.github.io/): Overview of six selected engineering projects, skills, recognition, and contact information.
+- [About and technical skills](https://tatethom.github.io/#about): SolidWorks, Onshape, OpenRocket, Bambu Studio, 3D printing, mechanical assembly, pneumatic prototyping, soldering, trade studies, Python, MATLAB, data analytics, and reinforcement learning.
+- [Awards and credentials](https://tatethom.github.io/#credentials): NASA HUNCH finalist (2025, Design and Prototyping), eight completed credentials, and FAA Part 107 in progress.
+- [Contact](https://tatethom.github.io/#contact): Professional contact and internship interests.
+- [LinkedIn profile](https://www.linkedin.com/in/tate-thomas29/): Professional background and credentials.
+- [GitHub profile](https://github.com/tatethom): Public repositories.
+
+## Engineering projects
+
+- [NASA HUNCH S.P.A.R.C. solar panel deployer](https://tatethom.github.io/projects/nasa-hunch.html): Five-person team, September 2024–April 2025. 2025 NASA HUNCH Design and Prototyping finalist; Tate designed enclosure walls and hinges and fabricated an inflatable prototype.
+- [Lunar Lander: Reward Shaping](https://tatethom.github.io/projects/lunar-lander.html): Independent simulated reinforcement learning study, December 2026. Trained 12 models, evaluated 1,200 episodes, and reported 95.7% game-defined success for potential-based reward shaping. This is a simulation result, not a real spacecraft flight result.
+- [Pretty Boy](https://tatethom.github.io/projects/pretty-boy.html): Ongoing university rocketry team project begun October 2026; Tate contributes to recovery-system engineering and trade studies.
+- [Pegasus](https://tatethom.github.io/projects/pegasus.html): Completed university rocketry team project, September–November 2026. Tate contributed to geometry and CAD, fin-can assembly, parachute attachment hardware, and paint.
+- [VTOL Drone](https://tatethom.github.io/projects/vtol-drone.html): Independent ongoing aircraft project begun July 2026, focused on soldering, electronics integration, and component compatibility.
+- [Independent 3D-Printed Rocket](https://tatethom.github.io/projects/independent-rocket.html): January–March 2025. Tate independently designed, manufactured, assembled, and launched a printed model rocket.
+
+## Credentials
+
+- [MATLAB Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=e665733f-3912-46bf-b2a2-2063c2b7edc0&): MathWorks course completed December 20, 2026.
+- [IBM SkillsBuild badges on Credly](https://www.credly.com/users/tate-thomas#credly): AI Applications, Unsupervised Learning Methods, Natural Language Processing, Data Analytics for Machine Learning, Supervised Learning Methods, Machine Learning Methods and Tools, and Artificial Intelligence Fundamentals.
+
+## Documents and reports
+
+- [Engineering portfolio PDF](https://tatethom.github.io/assets/engineering-portfolio.pdf): Selected engineering work, design challenges, contributions, outcomes, and technical skills.
+- [Résumé PDF](https://tatethom.github.io/assets/resume.pdf): Education, experience, projects, and qualifications.
+- [Lunar Lander technical research report](https://tatethom.github.io/assets/lunar-lander-report.pdf): Methods, comparison of models, evaluation results, and limitations.
+- [MATLAB Onramp certificate PDF](https://tatethom.github.io/assets/matlab-onramp-certificate.pdf): Course completion certificate.
+
+## Optional
+
+- [Portrait](https://tatethom.github.io/assets/portrait.webp): Tate Thomas in Corps of Cadets uniform.
+- [NASA HUNCH deployed prototype](https://tatethom.github.io/assets/hunch-deployed.webp): Original prototype in its open configuration.
+- [Lunar Lander simulation preview](https://tatethom.github.io/assets/lunar-lander-preview.png): Four agents in the reward-shaping simulation.
+- [Pretty Boy CAD](https://tatethom.github.io/assets/pretty-boy.webp): Team rocket CAD image.
+- [Pegasus photograph](https://tatethom.github.io/assets/pegasus.webp): Completed team rocket.
+- [VTOL drone photograph](https://tatethom.github.io/assets/vtol.webp): Independent drone project.
+- [Independent rocket flight still](https://tatethom.github.io/assets/model-flight.webp): Model rocket flight demonstration.
