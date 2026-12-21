@@ -7,8 +7,8 @@ This website is the primary public source for Tate's project descriptions, contr
 ## Portfolio and profile
 
 - [Engineering portfolio homepage](https://tatethom.github.io/): Overview of six selected engineering projects, skills, recognition, and contact information.
-- [About and technical skills](https://tatethom.github.io/#about): SolidWorks, Onshape, OpenRocket, Bambu Studio, 3D printing, mechanical assembly, pneumatic prototyping, soldering, trade studies, Python, MATLAB, data analytics, and reinforcement learning.
-- [Awards and credentials](https://tatethom.github.io/#credentials): NASA HUNCH finalist (2025, Design and Prototyping), eight completed credentials, and FAA Part 107 in progress.
+- [About and technical skills](https://tatethom.github.io/#about): SolidWorks, Onshape, OpenRocket, Bambu Studio, 3D printing, mechanical assembly, pneumatic prototyping, soldering, trade studies, Python, MATLAB, Simulink, data analytics, and reinforcement learning.
+- [Awards and credentials](https://tatethom.github.io/#credentials): NASA HUNCH finalist (2025, Design and Prototyping), nine completed credentials, and FAA Part 107 in progress.
 - [Contact](https://tatethom.github.io/#contact): Professional contact and internship interests.
 - [LinkedIn profile](https://www.linkedin.com/in/tate-thomas29/): Professional background and credentials.
 - [GitHub profile](https://github.com/tatethom): Public repositories.
@@ -25,6 +25,7 @@ This website is the primary public source for Tate's project descriptions, contr
 ## Credentials
 
 - [MATLAB Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=e665733f-3912-46bf-b2a2-2063c2b7edc0&): MathWorks course completed December 20, 2026.
+- [Simulink Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=82cb40b2-ac27-47a3-a920-bcf497b8cd4a&): MathWorks course completed December 21, 2026.
 - [IBM SkillsBuild badges on Credly](https://www.credly.com/users/tate-thomas#credly): AI Applications, Unsupervised Learning Methods, Natural Language Processing, Data Analytics for Machine Learning, Supervised Learning Methods, Machine Learning Methods and Tools, and Artificial Intelligence Fundamentals.
 
 ## Documents and reports
@@ -33,6 +34,8 @@ This website is the primary public source for Tate's project descriptions, contr
 - [Résumé PDF](https://tatethom.github.io/assets/resume.pdf): Education, experience, projects, and qualifications.
 - [Lunar Lander technical research report](https://tatethom.github.io/assets/lunar-lander-report.pdf): Methods, comparison of models, evaluation results, and limitations.
 - [MATLAB Onramp certificate PDF](https://tatethom.github.io/assets/matlab-onramp-certificate.pdf): Course completion certificate.
+
+- [Simulink Onramp certificate PDF](https://tatethom.github.io/assets/simulink-onramp-certificate.pdf): Course completion certificate.
 
 ## Optional
 
