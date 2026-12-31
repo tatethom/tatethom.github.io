@@ -6,7 +6,7 @@ This website is the primary public source for Tate's project descriptions, contr
 
 ## Portfolio and profile
 
-- [Engineering portfolio homepage](https://tatethom.github.io/): Overview of six selected engineering projects, skills, recognition, and contact information.
+- [Engineering portfolio homepage](https://tatethom.github.io/): Overview of seven selected engineering projects, skills, recognition, and contact information.
 - [About and technical skills](https://tatethom.github.io/#about): SolidWorks, Onshape, OpenRocket, Bambu Studio, 3D printing, mechanical assembly, pneumatic prototyping, soldering, trade studies, Python, MATLAB, Simulink, data analytics, and reinforcement learning.
 - [Awards and credentials](https://tatethom.github.io/#credentials): NASA HUNCH finalist (2025, Design and Prototyping), nine completed credentials, and FAA Part 107 in progress.
 - [Contact](https://tatethom.github.io/#contact): Professional contact and internship interests.
@@ -16,6 +16,7 @@ This website is the primary public source for Tate's project descriptions, contr
 ## Engineering projects
 
 - [NASA HUNCH S.P.A.R.C. solar panel deployer](https://tatethom.github.io/projects/nasa-hunch.html): Five-person team, September 2024–April 2025. 2025 NASA HUNCH Design and Prototyping finalist; Tate designed enclosure walls and hinges and fabricated an inflatable prototype.
+- [CubeSat Mission Simulator](https://tatethom.github.io/projects/cubesat.html): Independent spacecraft systems simulation (December 2026); five reference orbits, 400 scenarios, power and thermal analysis, hardware aging, communications and deterministic fault protection. Simulated failure rates decreased from 40.5% to 0.5%, with reduced average payload availability; 69 validation checks passed, 0 failed, 1 skipped. [Live dashboard](https://tatethom.github.io/cubesat-mission-simulator/) · [Source and data](https://github.com/tatethom/cubesat-mission-simulator) · [Technical report](https://tatethom.github.io/cubesat-mission-simulator/CubeSat_Technical_Report.pdf). Hypothetical hardware, not live telemetry or flight qualification.
 - [Lunar Lander: Reward Shaping](https://tatethom.github.io/projects/lunar-lander.html): Independent simulated reinforcement learning study, December 2026. Trained 12 models, evaluated 1,200 episodes, and reported 95.7% game-defined success for potential-based reward shaping. This is a simulation result, not a real spacecraft flight result.
 - [Pretty Boy](https://tatethom.github.io/projects/pretty-boy.html): Ongoing university rocketry team project begun October 2026; Tate contributes to recovery-system engineering and trade studies.
 - [Pegasus](https://tatethom.github.io/projects/pegasus.html): Completed university rocketry team project, September–November 2026. Tate contributed to geometry and CAD, fin-can assembly, parachute attachment hardware, and paint.
