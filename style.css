@@ -6,3 +6,18 @@ html[data-theme=light]{color-scheme:light;--bg:#f5f8fa;--panel:#fff;--panel2:#e8
 @media(min-width:801px){.hero h1{font-size:clamp(3.3rem,5.4vw,5.15rem)}.hero h1 span{font-size:.83em}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Local presentation styles formerly inline; compatible with restricted CSP. */
+.note-top8{font-size:13px;margin-top:8px}
+.space-top16{margin-top:16px}
+.note-top14{margin-top:14px;font-size:13px}
+.note-top15{margin-top:15px;font-size:13px}
+.table-scroll{overflow-x:auto;margin-top:24px}
+.data-table-460{width:100%;border-collapse:collapse;text-align:left;min-width:460px}
+.data-table-540{width:100%;border-collapse:collapse;text-align:left;min-width:540px}
+.data-table-heading{border-bottom:1px solid currentColor}
+.data-cell-padding{padding:12px}
+.data-table-row{border-bottom:1px solid #64748b55}
+.data-cell-bordered{padding:12px;border-bottom:1px solid #64748b55}
+.space-top18{margin-top:18px}
+.space-top12{margin-top:12px}
